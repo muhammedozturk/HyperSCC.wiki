@@ -34,7 +34,7 @@
 
 ### CODE EXPLANATIONS
 
-Following codes can be used to process 1000 instances to predict one-label programming language with PLIin R. 
+### Following codes can be used to process 1000 instances to predict one-label programming language with PLIin R. 
 
 library("algorithmia")
 mydata <- read.csv("question1.csv")
@@ -52,7 +52,7 @@ print(result)
 i <- i+1
 }
 
-The function given below is used to detect the number of words in a given string.
+### The function given below is used to detect the number of words in a given string.
 
 countWords <- function(x){
 	result <- sapply(strsplit(x, " "), length)
@@ -64,11 +64,11 @@ return (result)
 ###y13=>perl;y14=>bash;y15=>css;y16=>scala;y17=>html;y18=>lua
 ###y19=>haskell; y20=>markdown;y21=>R
 
-The line given below is in featureExtraction.R. This line checks tag data set along with a rule base.
+### The line given below is in featureExtraction.R. This line checks tag data set along with a rule base.
 
 resultF18 <- if(resultF18>=1 || tagCalculateLua(mydata[i,2])==1) 1 else 0
 
-The pearson correlation is performed with the following lines:
+### The pearson correlation is performed with the following lines:
 library(caret)
 correlationMatrix <- cor(resultF)
 wC <- resultF$wordCount
